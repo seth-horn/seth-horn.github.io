@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essay Title</title>
+  <style>
+/* Change the colors here to match your main page */
+:root {
+  --bg: #000000;
+  --text: #ececec;
+  --muted: #a8a8a8;
+  --link: #55d6ff;
+  --visited: #d49cff;
+  --hover: #ffe84a;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Bitstream Charter", "Charis SIL", serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 36em;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+a:link    { color: var(--link); }
+a:visited { color: var(--visited); }
+a:hover, a:focus-visible { color: var(--hover); }
+
+header { border-bottom: 3px double var(--muted); margin-bottom: 2rem; }
+h1 { font-size: 1.9rem; font-weight: normal; line-height: 1.25; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.3rem; margin-top: 2rem; }
+.date { color: var(--muted); font-style: italic; font-size: 0.95rem; }
+
+.essays li { margin-bottom: 1.25rem; }
+.essays p { margin: 0; }
+
+/* Pictures: full width by default */
+figure { margin: 1.75rem 0; }
+figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--muted); }
+figcaption { color: var(--muted); font-size: 0.9rem; font-style: italic; margin-top: 0.4rem; }
+
+/* Use <figure class="right"> for a small picture beside the text */
+figure.right { float: right; width: 45%; margin: 0.4rem 0 1rem 1.25rem; }
+
+footer { clear: both; border-top: 3px double var(--muted); margin-top: 3rem; padding-top: 0.5rem; font-size: 0.95rem; }
+
+@media (max-width: 500px) {
+  figure.right { float: none; width: auto; margin: 1.5rem 0; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <p>[ <a href="index.html">home</a> ] [ <a href="essays.html">all essays</a> ]</p>
+    <h1>Essay Title Goes Here</h1>
+    <p class="date">December 23, 2026</p>
+  </header>
+
+  <main>
+    <p>Start your essay here. Each paragraph goes between its own pair of p tags. This sample text is long enough to show how a few lines sit on the page, with a <a href="#more">link</a> along the way.</p>
+
+    <!-- PICTURE (optional): delete this block if the essay has none.
+         Replace the src with something like "images/garden.jpg" -->
+    <figure>
+      <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='640' height='360' fill='%23222'/><text x='320' y='188' fill='%23aaa' font-family='Georgia' font-size='24' text-anchor='middle'>your picture here</text></svg>" alt="Describe the picture here">
+      <figcaption>A caption for the picture.</figcaption>
+    </figure>
+
+    <h2 id="more">A section heading, if you want one</h2>
+    <p>More of your essay. Shorter essays can skip headings entirely.</p>
+  </main>
+
+  <footer>
+    <p><a href="essays.html">Back to all essays</a></p>
+  </footer>
+</body>
+</html>
