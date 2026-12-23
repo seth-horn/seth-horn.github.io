@@ -1,0 +1,47 @@
+/* Change the colors here to match your main page */
+:root {
+  --bg: #000000;
+  --text: #ececec;
+  --muted: #a8a8a8;
+  --link: #55d6ff;
+  --visited: #d49cff;
+  --hover: #ffe84a;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Bitstream Charter", "Charis SIL", serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 36em;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+a:link    { color: var(--link); }
+a:visited { color: var(--visited); }
+a:hover, a:focus-visible { color: var(--hover); }
+
+header { border-bottom: 3px double var(--muted); margin-bottom: 2rem; }
+h1 { font-size: 1.9rem; font-weight: normal; line-height: 1.25; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.3rem; margin-top: 2rem; }
+.date { color: var(--muted); font-style: italic; font-size: 0.95rem; }
+
+.essays li { margin-bottom: 1.25rem; }
+.essays p { margin: 0; }
+
+/* Pictures: full width by default */
+figure { margin: 1.75rem 0; }
+figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--muted); }
+figcaption { color: var(--muted); font-size: 0.9rem; font-style: italic; margin-top: 0.4rem; }
+
+/* Use <figure class="right"> for a small picture beside the text */
+figure.right { float: right; width: 45%; margin: 0.4rem 0 1rem 1.25rem; }
+
+footer { clear: both; border-top: 3px double var(--muted); margin-top: 3rem; padding-top: 0.5rem; font-size: 0.95rem; }
+
+@media (max-width: 500px) {
+  figure.right { float: none; width: auto; margin: 1.5rem 0; }
+}
