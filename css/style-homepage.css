@@ -51,7 +51,3 @@ body {
 .links a:hover {
   text-decoration: underline;
 }
-
-a[href] {
-  cursor: pointer !important;
-}
