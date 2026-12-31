@@ -66,8 +66,3 @@ body {
   flex-direction: column;
   gap: 20px;
 }
-
-
-a[href] {
-  cursor: pointer !important;
-}
