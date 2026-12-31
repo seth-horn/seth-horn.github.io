@@ -35,5 +35,9 @@ table {
 textarea {
   white-space: revert;
 }
+
+a[href] {
+  cursor: pointer;
+}
 /* CSS Document */
 
